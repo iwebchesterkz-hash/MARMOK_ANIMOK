@@ -110,18 +110,18 @@ export default function BioPage() {
                 </p>
 
                 <div className="w-full flex flex-col gap-3 mb-7">
-                    {/*<button*/}
-                    {/*    type="button"*/}
-                    {/*    onClick={toggle}*/}
-                    {/*    className={`z-30 text-center flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-bold backdrop-blur-md border transition-all active:scale-95 ${*/}
-                    {/*        isPlaying*/}
-                    {/*            ? 'bg-amber-400/20 border-amber-400/60 text-amber-300 shadow-lg shadow-amber-500/20'*/}
-                    {/*            : 'bg-[#181b2a]/80 border-white/15 text-slate-300 hover:border-white/30'*/}
-                    {/*    }`}*/}
-                    {/*>*/}
-                    {/*    <span className={isPlaying ? 'animate-bounce' : ''}>{isPlaying ? '🎄' : '🔇'}</span>*/}
-                    {/*    <span>{isPlaying ? 'Дискатека' : 'Нажми что бы улыбнуться =)'}</span>*/}
-                    {/*</button>*/}
+                    <button
+                        type="button"
+                        onClick={toggle}
+                        className={`z-30 text-center flex items-center gap-2 px-3.5 py-2 rounded-full text-xs font-bold backdrop-blur-md border transition-all active:scale-95 ${
+                            isPlaying
+                                ? 'bg-amber-400/20 border-amber-400/60 text-amber-300 shadow-lg shadow-amber-500/20'
+                                : 'bg-[#181b2a]/80 border-white/15 text-slate-300 hover:border-white/30'
+                        }`}
+                    >
+                        <span className={isPlaying ? 'animate-bounce' : ''}>{isPlaying ? '🎄' : '🔇'}</span>
+                        <span>{isPlaying ? 'Дискатека' : 'Нажми что бы улыбнуться =)'}</span>
+                    </button>
                     <a
                         href={TG_CHANNEL_URL}
                         target="_blank"
